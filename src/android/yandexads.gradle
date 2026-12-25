@@ -62,7 +62,7 @@ maven {
         // exclude group: 'com.unity3d.ads-mediation', module: 'adquality-sdk'
         // }
         // implementation 'com.yandex.ads.mediation:mobileads-tapjoy:14.8.0.1'
-        implementation 'com.yandex.android:mobileads:8.6.0'
+        implementation 'com.yandex.android:mobileads:8.8.0'
         // implementation 'com.yandex.ads.mediation:mobileads-vungle:7.7.8.1'
         // implementation 'com.yandex.ads.mediation:mobileads-bigoads:6.1.0.0'
         // implementation 'com.yandex.ads.mediation:mobileads-mintegral:17.1.81.1'
